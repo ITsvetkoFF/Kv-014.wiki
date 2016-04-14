@@ -1,4 +1,4 @@
 #Spring Profiles
 
 ### Useful links
-*[XML configuration](http://goo.gl/4ECBPf)
+-[XML configuration](http://goo.gl/4ECBPf)
