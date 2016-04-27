@@ -1,4 +1,4 @@
-All custom exceptions should extend `ApplicationException` and define constructor that accepts message, reason and cause.
+All custom application exceptions should extend `ApplicationException` and define constructor that accepts message, reason and cause.
 
 ```
 public class PersistenceException extends ApplicationException {
