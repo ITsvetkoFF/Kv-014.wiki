@@ -1,4 +1,4 @@
-How to open documentation draft:
+How to view REST API documentation:
 
 1. Go to http://editor.swagger.io/#/
 2. Click File -> Import URL
