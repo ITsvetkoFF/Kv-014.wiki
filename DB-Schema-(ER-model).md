@@ -1,1 +1,1 @@
-![](https://github.com/ITsvetkoFF/Kv-014/blob/develop/SQL%20data/ER_model_v2.0.bmp)
+![](http://oi65.tinypic.com/335craf.jpg)
