@@ -2,7 +2,7 @@ All custom application exceptions should extend `ApplicationException` and defin
 
 ```
 public class PersistenceException extends ApplicationException {
-    public PersistenceException(String message, ExceptionReason reason, Throwable cause) {
+    protected PersistenceException(String message, ExceptionReason reason, Throwable cause) {
         super(message, reason, cause);
     }
 }
