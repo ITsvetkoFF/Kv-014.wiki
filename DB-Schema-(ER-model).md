@@ -1,1 +1,1 @@
-![](http://oi65.tinypic.com/335craf.jpg)
+![](http://i67.tinypic.com/10z4f90.png)
