@@ -2,14 +2,14 @@
      ☐ default methods
      ☐ static methods in interfaces
      ☐ Anonymous Inner Classes? NO, THANKS
-     ☐ FunctionlInterface (@ also)
+     ☐ FunctionalInterface (@ also)
      ☐ Introduce model Person
      ☐ Lambda expressions
-      ☐ syntax => forEach 3 varinats
+      ☐ syntax => forEach 3 variants
       ☐ type inferences
       ☐ one argument
       ☐ few arguments => Comparator
-      ☐ no argumetns => Runnable
+      ☐ no arguments => Runnable
       ☐ lambda with method reference => Runnable
 
      ☐ Package java.util.function
@@ -18,7 +18,7 @@
        ☐ Function<T, R> (BiFunction<T,U,R>)
          ☐ compose => plusHalf minus20
          ☐ andThen => vv
-         ☐ indentity
+         ☐ identity
        ☐ Predicate<T> (BiPredicate<T, U>) => isEven
          ☐ negate => isOdd
          ☐ and => GT3
@@ -45,7 +45,7 @@
         ☐ collect
           ☐ Collectors
             ☐ toList() (Map, Set, etc) => distinct names
-            ☐ toMap() => group people to thier hash code
+            ☐ toMap() => group people to their hash code
             ☐ groupingBy() => group people by name
               ☐ mapping() => group people by name to their ages
             ☐ joining() => names CSV in upperCase
@@ -58,7 +58,7 @@
           ☐ orElse
           ☐ ifPresent
         ☐ Generating streams
-          ☐ Collenction.stream()
+          ☐ Collection.stream()
           ☐ Stream.of() => 1 to 10
           ☐ Stream.generate() => Object.hash
           ☐ Stream.iterate() => from 0 by 5 - 200 times
